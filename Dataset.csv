@@ -1,0 +1,265 @@
+REF_DATE,GEO,DGUID,Difficulty finding child care,Population,Statistics,UOM,UOM_ID,SCALAR_FACTOR,SCALAR_ID,VECTOR,COORDINATE,VALUE,STATUS,SYMBOL,TERMINATED,DECIMALS
+2025,"Canada, excluding the territories",,"No, did not have difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286241,15.1.1.1,561300.0,,,,0
+2025,"Canada, excluding the territories",,"No, did not have difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286242,15.1.1.2,55.4,,,,1
+2025,"Canada, excluding the territories",,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286243,15.1.1.3,53.0,,,,1
+2025,"Canada, excluding the territories",,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286244,15.1.1.4,57.7,,,,1
+2025,"Canada, excluding the territories",,"No, did not have difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286245,15.1.2.1,436600.0,,,,0
+2025,"Canada, excluding the territories",,"No, did not have difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286246,15.1.2.2,23.2,,,,1
+2025,"Canada, excluding the territories",,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286247,15.1.2.3,21.7,,,,1
+2025,"Canada, excluding the territories",,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286248,15.1.2.4,24.7,,,,1
+2025,"Canada, excluding the territories",,"Yes, had difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286249,15.2.1.1,305600.0,,,,0
+2025,"Canada, excluding the territories",,"Yes, had difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286250,15.2.1.2,30.2,,,,1
+2025,"Canada, excluding the territories",,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286251,15.2.1.3,28.1,,,,1
+2025,"Canada, excluding the territories",,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286252,15.2.1.4,32.4,,,,1
+2025,"Canada, excluding the territories",,"Yes, had difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286253,15.2.2.1,243100.0,,,,0
+2025,"Canada, excluding the territories",,"Yes, had difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286254,15.2.2.2,12.9,,,,1
+2025,"Canada, excluding the territories",,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286255,15.2.2.3,11.7,,,,1
+2025,"Canada, excluding the territories",,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286256,15.2.2.4,14.2,,,,1
+2025,"Canada, excluding the territories",,Did not look for child care,Among children using child care,Number of children,Number,223,units,0,v1810286257,15.3.1.1,146300.0,,,,0
+2025,"Canada, excluding the territories",,Did not look for child care,Among children using child care,Percentage of children,Percent,239,units,0,v1810286258,15.3.1.2,14.4,,,,1
+2025,"Canada, excluding the territories",,Did not look for child care,Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286259,15.3.1.3,12.8,,,,1
+2025,"Canada, excluding the territories",,Did not look for child care,Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286260,15.3.1.4,16.2,,,,1
+2025,"Canada, excluding the territories",,Did not look for child care,Among children not using child care,Number of children,Number,223,units,0,v1810286261,15.3.2.1,1205300.0,,,,0
+2025,"Canada, excluding the territories",,Did not look for child care,Among children not using child care,Percentage of children,Percent,239,units,0,v1810286262,15.3.2.2,63.9,,,,1
+2025,"Canada, excluding the territories",,Did not look for child care,Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286263,15.3.2.3,62.1,,,,1
+2025,"Canada, excluding the territories",,Did not look for child care,Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286264,15.3.2.4,65.7,,,,1
+2025,Newfoundland and Labrador,2021A000110,"No, did not have difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810285929,2.1.1.1,6500.0,,,,0
+2025,Newfoundland and Labrador,2021A000110,"No, did not have difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810285930,2.1.1.2,46.5,,,,1
+2025,Newfoundland and Labrador,2021A000110,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285931,2.1.1.3,39.4,,,,1
+2025,Newfoundland and Labrador,2021A000110,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285932,2.1.1.4,53.7,,,,1
+2025,Newfoundland and Labrador,2021A000110,"No, did not have difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810285933,2.1.2.1,3500.0,E,,,0
+2025,Newfoundland and Labrador,2021A000110,"No, did not have difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810285934,2.1.2.2,18.0,,,,1
+2025,Newfoundland and Labrador,2021A000110,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285935,2.1.2.3,14.1,,,,1
+2025,Newfoundland and Labrador,2021A000110,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285936,2.1.2.4,22.6,,,,1
+2025,Newfoundland and Labrador,2021A000110,"Yes, had difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810285937,2.2.1.1,5600.0,,,,0
+2025,Newfoundland and Labrador,2021A000110,"Yes, had difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810285938,2.2.1.2,40.0,,,,1
+2025,Newfoundland and Labrador,2021A000110,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285939,2.2.1.3,33.3,,,,1
+2025,Newfoundland and Labrador,2021A000110,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285940,2.2.1.4,47.0,,,,1
+2025,Newfoundland and Labrador,2021A000110,"Yes, had difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810285941,2.2.2.1,4200.0,E,,,0
+2025,Newfoundland and Labrador,2021A000110,"Yes, had difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810285942,2.2.2.2,21.2,,,,1
+2025,Newfoundland and Labrador,2021A000110,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285943,2.2.2.3,16.6,,,,1
+2025,Newfoundland and Labrador,2021A000110,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285944,2.2.2.4,26.7,,,,1
+2025,Newfoundland and Labrador,2021A000110,Did not look for child care,Among children using child care,Number of children,Number,223,units,0,v1810285945,2.3.1.1,,F,,,0
+2025,Newfoundland and Labrador,2021A000110,Did not look for child care,Among children using child care,Percentage of children,Percent,239,units,0,v1810285946,2.3.1.2,13.6,,,,1
+2025,Newfoundland and Labrador,2021A000110,Did not look for child care,Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285947,2.3.1.3,9.6,,,,1
+2025,Newfoundland and Labrador,2021A000110,Did not look for child care,Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285948,2.3.1.4,18.8,,,,1
+2025,Newfoundland and Labrador,2021A000110,Did not look for child care,Among children not using child care,Number of children,Number,223,units,0,v1810285949,2.3.2.1,11900.0,,,,0
+2025,Newfoundland and Labrador,2021A000110,Did not look for child care,Among children not using child care,Percentage of children,Percent,239,units,0,v1810285950,2.3.2.2,60.8,,,,1
+2025,Newfoundland and Labrador,2021A000110,Did not look for child care,Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285951,2.3.2.3,54.7,,,,1
+2025,Newfoundland and Labrador,2021A000110,Did not look for child care,Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285952,2.3.2.4,66.6,,,,1
+2025,Prince Edward Island,2021A000111,"No, did not have difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810285953,3.1.1.1,2100.0,,,,0
+2025,Prince Edward Island,2021A000111,"No, did not have difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810285954,3.1.1.2,51.0,,,,1
+2025,Prince Edward Island,2021A000111,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285955,3.1.1.3,43.0,,,,1
+2025,Prince Edward Island,2021A000111,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285956,3.1.1.4,58.8,,,,1
+2025,Prince Edward Island,2021A000111,"No, did not have difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810285957,3.1.2.1,2000.0,E,,,0
+2025,Prince Edward Island,2021A000111,"No, did not have difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810285958,3.1.2.2,25.6,,,,1
+2025,Prince Edward Island,2021A000111,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285959,3.1.2.3,20.4,,,,1
+2025,Prince Edward Island,2021A000111,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285960,3.1.2.4,31.6,,,,1
+2025,Prince Edward Island,2021A000111,"Yes, had difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810285961,3.2.1.1,1600.0,E,,,0
+2025,Prince Edward Island,2021A000111,"Yes, had difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810285962,3.2.1.2,39.2,,,,1
+2025,Prince Edward Island,2021A000111,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285963,3.2.1.3,31.9,,,,1
+2025,Prince Edward Island,2021A000111,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285964,3.2.1.4,47.1,,,,1
+2025,Prince Edward Island,2021A000111,"Yes, had difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810285965,3.2.2.1,,F,,,0
+2025,Prince Edward Island,2021A000111,"Yes, had difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810285966,3.2.2.2,11.3,,,,1
+2025,Prince Edward Island,2021A000111,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285967,3.2.2.3,7.9,,,,1
+2025,Prince Edward Island,2021A000111,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285968,3.2.2.4,15.9,,,,1
+2025,Prince Edward Island,2021A000111,Did not look for child care,Among children using child care,Number of children,Number,223,units,0,v1810285969,3.3.1.1,,F,,,0
+2025,Prince Edward Island,2021A000111,Did not look for child care,Among children using child care,Percentage of children,Percent,239,units,0,v1810285970,3.3.1.2,9.8,,,,1
+2025,Prince Edward Island,2021A000111,Did not look for child care,Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285971,3.3.1.3,6.2,,,,1
+2025,Prince Edward Island,2021A000111,Did not look for child care,Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285972,3.3.1.4,15.2,,,,1
+2025,Prince Edward Island,2021A000111,Did not look for child care,Among children not using child care,Number of children,Number,223,units,0,v1810285973,3.3.2.1,4900.0,,,,0
+2025,Prince Edward Island,2021A000111,Did not look for child care,Among children not using child care,Percentage of children,Percent,239,units,0,v1810285974,3.3.2.2,63.1,,,,1
+2025,Prince Edward Island,2021A000111,Did not look for child care,Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285975,3.3.2.3,56.9,,,,1
+2025,Prince Edward Island,2021A000111,Did not look for child care,Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285976,3.3.2.4,68.9,,,,1
+2025,Nova Scotia,2021A000112,"No, did not have difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810285977,4.1.1.1,13600.0,,,,0
+2025,Nova Scotia,2021A000112,"No, did not have difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810285978,4.1.1.2,46.5,,,,1
+2025,Nova Scotia,2021A000112,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285979,4.1.1.3,39.6,,,,1
+2025,Nova Scotia,2021A000112,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285980,4.1.1.4,53.6,,,,1
+2025,Nova Scotia,2021A000112,"No, did not have difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810285981,4.1.2.1,8400.0,E,,,0
+2025,Nova Scotia,2021A000112,"No, did not have difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810285982,4.1.2.2,20.5,,,,1
+2025,Nova Scotia,2021A000112,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285983,4.1.2.3,16.0,,,,1
+2025,Nova Scotia,2021A000112,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285984,4.1.2.4,26.0,,,,1
+2025,Nova Scotia,2021A000112,"Yes, had difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810285985,4.2.1.1,11200.0,,,,0
+2025,Nova Scotia,2021A000112,"Yes, had difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810285986,4.2.1.2,38.2,,,,1
+2025,Nova Scotia,2021A000112,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285987,4.2.1.3,31.6,,,,1
+2025,Nova Scotia,2021A000112,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285988,4.2.1.4,45.2,,,,1
+2025,Nova Scotia,2021A000112,"Yes, had difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810285989,4.2.2.1,5800.0,E,,,0
+2025,Nova Scotia,2021A000112,"Yes, had difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810285990,4.2.2.2,14.3,,,,1
+2025,Nova Scotia,2021A000112,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285991,4.2.2.3,10.9,,,,1
+2025,Nova Scotia,2021A000112,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285992,4.2.2.4,18.5,,,,1
+2025,Nova Scotia,2021A000112,Did not look for child care,Among children using child care,Number of children,Number,223,units,0,v1810285993,4.3.1.1,,F,,,0
+2025,Nova Scotia,2021A000112,Did not look for child care,Among children using child care,Percentage of children,Percent,239,units,0,v1810285994,4.3.1.2,15.3,,,,1
+2025,Nova Scotia,2021A000112,Did not look for child care,Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285995,4.3.1.3,10.8,,,,1
+2025,Nova Scotia,2021A000112,Did not look for child care,Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810285996,4.3.1.4,21.3,,,,1
+2025,Nova Scotia,2021A000112,Did not look for child care,Among children not using child care,Number of children,Number,223,units,0,v1810285997,4.3.2.1,26600.0,,,,0
+2025,Nova Scotia,2021A000112,Did not look for child care,Among children not using child care,Percentage of children,Percent,239,units,0,v1810285998,4.3.2.2,65.2,,,,1
+2025,Nova Scotia,2021A000112,Did not look for child care,Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810285999,4.3.2.3,59.4,,,,1
+2025,Nova Scotia,2021A000112,Did not look for child care,Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286000,4.3.2.4,70.5,,,,1
+2025,New Brunswick,2021A000113,"No, did not have difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286001,5.1.1.1,12000.0,,,,0
+2025,New Brunswick,2021A000113,"No, did not have difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286002,5.1.1.2,55.0,,,,1
+2025,New Brunswick,2021A000113,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286003,5.1.1.3,48.2,,,,1
+2025,New Brunswick,2021A000113,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286004,5.1.1.4,61.7,,,,1
+2025,New Brunswick,2021A000113,"No, did not have difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286005,5.1.2.1,7800.0,,,,0
+2025,New Brunswick,2021A000113,"No, did not have difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286006,5.1.2.2,21.2,,,,1
+2025,New Brunswick,2021A000113,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286007,5.1.2.3,17.2,,,,1
+2025,New Brunswick,2021A000113,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286008,5.1.2.4,25.8,,,,1
+2025,New Brunswick,2021A000113,"Yes, had difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286009,5.2.1.1,8400.0,,,,0
+2025,New Brunswick,2021A000113,"Yes, had difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286010,5.2.1.2,38.5,,,,1
+2025,New Brunswick,2021A000113,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286011,5.2.1.3,32.0,,,,1
+2025,New Brunswick,2021A000113,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286012,5.2.1.4,45.4,,,,1
+2025,New Brunswick,2021A000113,"Yes, had difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286013,5.2.2.1,5600.0,E,,,0
+2025,New Brunswick,2021A000113,"Yes, had difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286014,5.2.2.2,15.4,,,,1
+2025,New Brunswick,2021A000113,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286015,5.2.2.3,11.7,,,,1
+2025,New Brunswick,2021A000113,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286016,5.2.2.4,20.0,,,,1
+2025,New Brunswick,2021A000113,Did not look for child care,Among children using child care,Number of children,Number,223,units,0,v1810286017,5.3.1.1,,F,,,0
+2025,New Brunswick,2021A000113,Did not look for child care,Among children using child care,Percentage of children,Percent,239,units,0,v1810286018,5.3.1.2,6.5,,,,1
+2025,New Brunswick,2021A000113,Did not look for child care,Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286019,5.3.1.3,4.1,,,,1
+2025,New Brunswick,2021A000113,Did not look for child care,Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286020,5.3.1.4,10.0,,,,1
+2025,New Brunswick,2021A000113,Did not look for child care,Among children not using child care,Number of children,Number,223,units,0,v1810286021,5.3.2.1,23200.0,,,,0
+2025,New Brunswick,2021A000113,Did not look for child care,Among children not using child care,Percentage of children,Percent,239,units,0,v1810286022,5.3.2.2,63.4,,,,1
+2025,New Brunswick,2021A000113,Did not look for child care,Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286023,5.3.2.3,58.1,,,,1
+2025,New Brunswick,2021A000113,Did not look for child care,Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286024,5.3.2.4,68.4,,,,1
+2025,Quebec,2021A000124,"No, did not have difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286025,6.1.1.1,245400.0,,,,0
+2025,Quebec,2021A000124,"No, did not have difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286026,6.1.1.2,83.3,,,,1
+2025,Quebec,2021A000124,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286027,6.1.1.3,80.1,,,,1
+2025,Quebec,2021A000124,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286028,6.1.1.4,86.1,,,,1
+2025,Quebec,2021A000124,"No, did not have difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286029,6.1.2.1,152900.0,,,,0
+2025,Quebec,2021A000124,"No, did not have difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286030,6.1.2.2,42.2,,,,1
+2025,Quebec,2021A000124,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286031,6.1.2.3,38.3,,,,1
+2025,Quebec,2021A000124,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286032,6.1.2.4,46.1,,,,1
+2025,Quebec,2021A000124,"Yes, had difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286033,6.2.1.1,,F,,,0
+2025,Quebec,2021A000124,"Yes, had difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286034,6.2.1.2,4.2,,,,1
+2025,Quebec,2021A000124,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286035,6.2.1.3,2.8,,,,1
+2025,Quebec,2021A000124,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286036,6.2.1.4,6.1,,,,1
+2025,Quebec,2021A000124,"Yes, had difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286037,6.2.2.1,,F,,,0
+2025,Quebec,2021A000124,"Yes, had difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286038,6.2.2.2,4.7,,,,1
+2025,Quebec,2021A000124,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286039,6.2.2.3,3.4,,,,1
+2025,Quebec,2021A000124,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286040,6.2.2.4,6.4,,,,1
+2025,Quebec,2021A000124,Did not look for child care,Among children using child care,Number of children,Number,223,units,0,v1810286041,6.3.1.1,36900.0,E,,,0
+2025,Quebec,2021A000124,Did not look for child care,Among children using child care,Percentage of children,Percent,239,units,0,v1810286042,6.3.1.2,12.5,,,,1
+2025,Quebec,2021A000124,Did not look for child care,Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286043,6.3.1.3,10.1,,,,1
+2025,Quebec,2021A000124,Did not look for child care,Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286044,6.3.1.4,15.5,,,,1
+2025,Quebec,2021A000124,Did not look for child care,Among children not using child care,Number of children,Number,223,units,0,v1810286045,6.3.2.1,192900.0,,,,0
+2025,Quebec,2021A000124,Did not look for child care,Among children not using child care,Percentage of children,Percent,239,units,0,v1810286046,6.3.2.2,53.2,,,,1
+2025,Quebec,2021A000124,Did not look for child care,Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286047,6.3.2.3,49.2,,,,1
+2025,Quebec,2021A000124,Did not look for child care,Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286048,6.3.2.4,57.1,,,,1
+2025,Ontario,2021A000135,"No, did not have difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286049,7.1.1.1,146700.0,,,,0
+2025,Ontario,2021A000135,"No, did not have difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286050,7.1.1.2,43.6,,,,1
+2025,Ontario,2021A000135,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286051,7.1.1.3,38.7,,,,1
+2025,Ontario,2021A000135,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286052,7.1.1.4,48.8,,,,1
+2025,Ontario,2021A000135,"No, did not have difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286053,7.1.2.1,145300.0,,,,0
+2025,Ontario,2021A000135,"No, did not have difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286054,7.1.2.2,19.0,,,,1
+2025,Ontario,2021A000135,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286055,7.1.2.3,16.5,,,,1
+2025,Ontario,2021A000135,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286056,7.1.2.4,21.7,,,,1
+2025,Ontario,2021A000135,"Yes, had difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286057,7.2.1.1,142400.0,,,,0
+2025,Ontario,2021A000135,"Yes, had difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286058,7.2.1.2,42.4,,,,1
+2025,Ontario,2021A000135,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286059,7.2.1.3,37.5,,,,1
+2025,Ontario,2021A000135,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286060,7.2.1.4,47.4,,,,1
+2025,Ontario,2021A000135,"Yes, had difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286061,7.2.2.1,109300.0,,,,0
+2025,Ontario,2021A000135,"Yes, had difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286062,7.2.2.2,14.2,,,,1
+2025,Ontario,2021A000135,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286063,7.2.2.3,12.0,,,,1
+2025,Ontario,2021A000135,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286064,7.2.2.4,16.9,,,,1
+2025,Ontario,2021A000135,Did not look for child care,Among children using child care,Number of children,Number,223,units,0,v1810286065,7.3.1.1,47000.0,E,,,0
+2025,Ontario,2021A000135,Did not look for child care,Among children using child care,Percentage of children,Percent,239,units,0,v1810286066,7.3.1.2,14.0,,,,1
+2025,Ontario,2021A000135,Did not look for child care,Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286067,7.3.1.3,10.9,,,,1
+2025,Ontario,2021A000135,Did not look for child care,Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286068,7.3.1.4,17.8,,,,1
+2025,Ontario,2021A000135,Did not look for child care,Among children not using child care,Number of children,Number,223,units,0,v1810286069,7.3.2.1,512200.0,,,,0
+2025,Ontario,2021A000135,Did not look for child care,Among children not using child care,Percentage of children,Percent,239,units,0,v1810286070,7.3.2.2,66.8,,,,1
+2025,Ontario,2021A000135,Did not look for child care,Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286071,7.3.2.3,63.4,,,,1
+2025,Ontario,2021A000135,Did not look for child care,Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286072,7.3.2.4,70.0,,,,1
+2025,Manitoba,2021A000146,"No, did not have difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286073,8.1.1.1,14100.0,,,,0
+2025,Manitoba,2021A000146,"No, did not have difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286074,8.1.1.2,33.3,,,,1
+2025,Manitoba,2021A000146,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286075,8.1.1.3,26.8,,,,1
+2025,Manitoba,2021A000146,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286076,8.1.1.4,40.6,,,,1
+2025,Manitoba,2021A000146,"No, did not have difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286077,8.1.2.1,11800.0,E,,,0
+2025,Manitoba,2021A000146,"No, did not have difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286078,8.1.2.2,16.4,,,,1
+2025,Manitoba,2021A000146,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286079,8.1.2.3,12.7,,,,1
+2025,Manitoba,2021A000146,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286080,8.1.2.4,20.8,,,,1
+2025,Manitoba,2021A000146,"Yes, had difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286081,8.2.1.1,22000.0,,,,0
+2025,Manitoba,2021A000146,"Yes, had difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286082,8.2.1.2,51.9,,,,1
+2025,Manitoba,2021A000146,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286083,8.2.1.3,44.9,,,,1
+2025,Manitoba,2021A000146,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286084,8.2.1.4,58.9,,,,1
+2025,Manitoba,2021A000146,"Yes, had difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286085,8.2.2.1,12400.0,E,,,0
+2025,Manitoba,2021A000146,"Yes, had difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286086,8.2.2.2,17.3,,,,1
+2025,Manitoba,2021A000146,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286087,8.2.2.3,13.2,,,,1
+2025,Manitoba,2021A000146,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286088,8.2.2.4,22.2,,,,1
+2025,Manitoba,2021A000146,Did not look for child care,Among children using child care,Number of children,Number,223,units,0,v1810286089,8.3.1.1,,F,,,0
+2025,Manitoba,2021A000146,Did not look for child care,Among children using child care,Percentage of children,Percent,239,units,0,v1810286090,8.3.1.2,14.7,,,,1
+2025,Manitoba,2021A000146,Did not look for child care,Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286091,8.3.1.3,9.8,,,,1
+2025,Manitoba,2021A000146,Did not look for child care,Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286092,8.3.1.4,21.5,,,,1
+2025,Manitoba,2021A000146,Did not look for child care,Among children not using child care,Number of children,Number,223,units,0,v1810286093,8.3.2.1,47800.0,,,,0
+2025,Manitoba,2021A000146,Did not look for child care,Among children not using child care,Percentage of children,Percent,239,units,0,v1810286094,8.3.2.2,66.4,,,,1
+2025,Manitoba,2021A000146,Did not look for child care,Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286095,8.3.2.3,60.9,,,,1
+2025,Manitoba,2021A000146,Did not look for child care,Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286096,8.3.2.4,71.4,,,,1
+2025,Saskatchewan,2021A000147,"No, did not have difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286097,9.1.1.1,16600.0,,,,0
+2025,Saskatchewan,2021A000147,"No, did not have difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286098,9.1.1.2,49.8,,,,1
+2025,Saskatchewan,2021A000147,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286099,9.1.1.3,42.9,,,,1
+2025,Saskatchewan,2021A000147,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286100,9.1.1.4,56.7,,,,1
+2025,Saskatchewan,2021A000147,"No, did not have difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286101,9.1.2.1,15600.0,,,,0
+2025,Saskatchewan,2021A000147,"No, did not have difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286102,9.1.2.2,22.4,,,,1
+2025,Saskatchewan,2021A000147,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286103,9.1.2.3,18.4,,,,1
+2025,Saskatchewan,2021A000147,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286104,9.1.2.4,26.9,,,,1
+2025,Saskatchewan,2021A000147,"Yes, had difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286105,9.2.1.1,12500.0,,,,0
+2025,Saskatchewan,2021A000147,"Yes, had difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286106,9.2.1.2,37.7,,,,1
+2025,Saskatchewan,2021A000147,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286107,9.2.1.3,31.0,,,,1
+2025,Saskatchewan,2021A000147,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286108,9.2.1.4,44.8,,,,1
+2025,Saskatchewan,2021A000147,"Yes, had difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286109,9.2.2.1,9800.0,E,,,0
+2025,Saskatchewan,2021A000147,"Yes, had difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286110,9.2.2.2,14.1,,,,1
+2025,Saskatchewan,2021A000147,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286111,9.2.2.3,10.8,,,,1
+2025,Saskatchewan,2021A000147,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286112,9.2.2.4,18.2,,,,1
+2025,Saskatchewan,2021A000147,Did not look for child care,Among children using child care,Number of children,Number,223,units,0,v1810286113,9.3.1.1,,F,,,0
+2025,Saskatchewan,2021A000147,Did not look for child care,Among children using child care,Percentage of children,Percent,239,units,0,v1810286114,9.3.1.2,12.6,,,,1
+2025,Saskatchewan,2021A000147,Did not look for child care,Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286115,9.3.1.3,8.8,,,,1
+2025,Saskatchewan,2021A000147,Did not look for child care,Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286116,9.3.1.4,17.7,,,,1
+2025,Saskatchewan,2021A000147,Did not look for child care,Among children not using child care,Number of children,Number,223,units,0,v1810286117,9.3.2.1,44200.0,,,,0
+2025,Saskatchewan,2021A000147,Did not look for child care,Among children not using child care,Percentage of children,Percent,239,units,0,v1810286118,9.3.2.2,63.5,,,,1
+2025,Saskatchewan,2021A000147,Did not look for child care,Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286119,9.3.2.3,58.4,,,,1
+2025,Saskatchewan,2021A000147,Did not look for child care,Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286120,9.3.2.4,68.3,,,,1
+2025,Alberta,2021A000148,"No, did not have difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286121,10.1.1.1,55100.0,,,,0
+2025,Alberta,2021A000148,"No, did not have difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286122,10.1.1.2,49.0,,,,1
+2025,Alberta,2021A000148,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286123,10.1.1.3,42.3,,,,1
+2025,Alberta,2021A000148,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286124,10.1.1.4,55.8,,,,1
+2025,Alberta,2021A000148,"No, did not have difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286125,10.1.2.1,55800.0,,,,0
+2025,Alberta,2021A000148,"No, did not have difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286126,10.1.2.2,19.5,,,,1
+2025,Alberta,2021A000148,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286127,10.1.2.3,16.0,,,,1
+2025,Alberta,2021A000148,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286128,10.1.2.4,23.5,,,,1
+2025,Alberta,2021A000148,"Yes, had difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286129,10.2.1.1,37100.0,E,,,0
+2025,Alberta,2021A000148,"Yes, had difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286130,10.2.1.2,33.0,,,,1
+2025,Alberta,2021A000148,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286131,10.2.1.3,27.0,,,,1
+2025,Alberta,2021A000148,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286132,10.2.1.4,39.6,,,,1
+2025,Alberta,2021A000148,"Yes, had difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286133,10.2.2.1,33600.0,E,,,0
+2025,Alberta,2021A000148,"Yes, had difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286134,10.2.2.2,11.7,,,,1
+2025,Alberta,2021A000148,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286135,10.2.2.3,8.9,,,,1
+2025,Alberta,2021A000148,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286136,10.2.2.4,15.3,,,,1
+2025,Alberta,2021A000148,Did not look for child care,Among children using child care,Number of children,Number,223,units,0,v1810286137,10.3.1.1,,F,,,0
+2025,Alberta,2021A000148,Did not look for child care,Among children using child care,Percentage of children,Percent,239,units,0,v1810286138,10.3.1.2,18.0,,,,1
+2025,Alberta,2021A000148,Did not look for child care,Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286139,10.3.1.3,12.7,,,,1
+2025,Alberta,2021A000148,Did not look for child care,Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286140,10.3.1.4,24.8,,,,1
+2025,Alberta,2021A000148,Did not look for child care,Among children not using child care,Number of children,Number,223,units,0,v1810286141,10.3.2.1,197000.0,,,,0
+2025,Alberta,2021A000148,Did not look for child care,Among children not using child care,Percentage of children,Percent,239,units,0,v1810286142,10.3.2.2,68.8,,,,1
+2025,Alberta,2021A000148,Did not look for child care,Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286143,10.3.2.3,64.2,,,,1
+2025,Alberta,2021A000148,Did not look for child care,Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286144,10.3.2.4,73.0,,,,1
+2025,British Columbia,2021A000159,"No, did not have difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286145,11.1.1.1,49100.0,,,,0
+2025,British Columbia,2021A000159,"No, did not have difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286146,11.1.1.2,39.2,,,,1
+2025,British Columbia,2021A000159,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286147,11.1.1.3,33.0,,,,1
+2025,British Columbia,2021A000159,"No, did not have difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286148,11.1.1.4,45.8,,,,1
+2025,British Columbia,2021A000159,"No, did not have difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286149,11.1.2.1,33500.0,E,,,0
+2025,British Columbia,2021A000159,"No, did not have difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286150,11.1.2.2,15.1,,,,1
+2025,British Columbia,2021A000159,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286151,11.1.2.3,12.0,,,,1
+2025,British Columbia,2021A000159,"No, did not have difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286152,11.1.2.4,18.7,,,,1
+2025,British Columbia,2021A000159,"Yes, had difficulty finding child care",Among children using child care,Number of children,Number,223,units,0,v1810286153,11.2.1.1,52500.0,,,,0
+2025,British Columbia,2021A000159,"Yes, had difficulty finding child care",Among children using child care,Percentage of children,Percent,239,units,0,v1810286154,11.2.1.2,41.9,,,,1
+2025,British Columbia,2021A000159,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286155,11.2.1.3,35.7,,,,1
+2025,British Columbia,2021A000159,"Yes, had difficulty finding child care",Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286156,11.2.1.4,48.4,,,,1
+2025,British Columbia,2021A000159,"Yes, had difficulty finding child care",Among children not using child care,Number of children,Number,223,units,0,v1810286157,11.2.2.1,44400.0,,,,0
+2025,British Columbia,2021A000159,"Yes, had difficulty finding child care",Among children not using child care,Percentage of children,Percent,239,units,0,v1810286158,11.2.2.2,20.0,,,,1
+2025,British Columbia,2021A000159,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286159,11.2.2.3,16.5,,,,1
+2025,British Columbia,2021A000159,"Yes, had difficulty finding child care",Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286160,11.2.2.4,23.9,,,,1
+2025,British Columbia,2021A000159,Did not look for child care,Among children using child care,Number of children,Number,223,units,0,v1810286161,11.3.1.1,23600.0,E,,,0
+2025,British Columbia,2021A000159,Did not look for child care,Among children using child care,Percentage of children,Percent,239,units,0,v1810286162,11.3.1.2,18.8,,,,1
+2025,British Columbia,2021A000159,Did not look for child care,Among children using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286163,11.3.1.3,13.6,,,,1
+2025,British Columbia,2021A000159,Did not look for child care,Among children using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286164,11.3.1.4,25.4,,,,1
+2025,British Columbia,2021A000159,Did not look for child care,Among children not using child care,Number of children,Number,223,units,0,v1810286165,11.3.2.1,144500.0,,,,0
+2025,British Columbia,2021A000159,Did not look for child care,Among children not using child care,Percentage of children,Percent,239,units,0,v1810286166,11.3.2.2,65.0,,,,1
+2025,British Columbia,2021A000159,Did not look for child care,Among children not using child care,95% confidence interval (lower limit),Percent,239,units,0,v1810286167,11.3.2.3,60.4,,,,1
+2025,British Columbia,2021A000159,Did not look for child care,Among children not using child care,95% confidence interval (upper limit),Percent,239,units,0,v1810286168,11.3.2.4,69.3,,,,1

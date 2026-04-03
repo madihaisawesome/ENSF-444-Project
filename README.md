@@ -35,20 +35,6 @@ The notebooks apply the following preprocessing steps:
 - one-hot encode categorical variables
 - split the data into training and test sets
 
-## Decision Tree Workflow
-The decision tree notebook uses:
-- `ColumnTransformer` for preprocessing
-- `Pipeline` to combine preprocessing and modeling
-- `DecisionTreeRegressor` for training
-- evaluation with MAE, RMSE, and R²
-
-It also displays:
-- the most important features
-- sample actual vs. predicted values
-
-## Notes on the Notebooks
-Earlier notebook versions stored failed outputs inside the `.ipynb` file. The current version has been cleaned and re-run so the notebook reflects the working code instead of stale error messages.
-
 ## Requirements
 Recommended Python packages:
 - numpy
@@ -69,7 +55,3 @@ When the decision tree notebook runs successfully, it prints:
 - top feature importances
 - sample predictions
 
-## Future Improvements
-- add the Ridge Regression baseline notebook or section if your instructor expects the full comparison in the repository
-- tune hyperparameters for KNN and Decision Tree
-- compare model performance in a single summary table
